@@ -1,0 +1,6 @@
+{
+  "name": "খাতা-পত্তর | দোকানের হিসাব",
+  "description": "দোকানের দৈনন্দিন বেচাকেনা, খরচ, বাকি খাতা, স্টক ও লাভ-ক্ষতির সম্পূর্ণ হিসাব রাখার সহজ অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
